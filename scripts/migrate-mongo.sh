@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # migrate-mongo.sh — ONE-TIME: copy all data from the OLD mongo into the in-stack self-hosted mongo.
-# Run on the mini-pc from /home/shubham/ampersand, BEFORE the first consolidated deploy.
+# Run on the mini-pc from /home/shubham/apps/ampersand, BEFORE the first consolidated deploy.
 #   OLD_MONGO_URL="mongodb://<old-host>:27017/ampersand" bash scripts/migrate-mongo.sh
 # If the old mongo is another container on secure-net, use its container name as <old-host>.
 # Streams dump->restore through the mongo:7 tools over the stack network (no temp files). Idempotent (--drop).
